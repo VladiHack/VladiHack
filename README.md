@@ -30,7 +30,7 @@ I build web applications, APIs and interactive software, and enjoy exploring alg
 | Area | Repositories |
 | :--- | :--- |
 | Web applications | [Blog Application](https://github.com/VladiHack/BlogApplication) · [Hotel Reservations](https://github.com/VladiHack/HotelReservations) |
-| Backend APIs | [Farm API](https://github.com/VladiHack/FarmAPI) · [Hospital API](https://github.com/VladiHack/HospitalAPI) |
+| Backend APIs | [Farm API](https://github.com/VladiHack/FarmAPI) |
 | Algorithms & mathematics | [LeetCode](https://github.com/VladiHack/Leetcode) · [C++ Challenges](https://github.com/VladiHack/Cpp) · [Polynomial Calculator](https://github.com/VladiHack/PolynomialCalculator) |
 | University coursework | [Introduction to Programming — FMI](https://github.com/VladiHack/Introduction-to-programming-FMI) |
 
@@ -56,23 +56,6 @@ I build web applications, APIs and interactive software, and enjoy exploring alg
 
 ## GitHub activity
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=VladiHack&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark">
-    <img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=VladiHack&amp;show_icons=true&amp;hide_border=true&amp;theme=default">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=VladiHack&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark">
-    <img height="165" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VladiHack&amp;layout=compact&amp;hide_border=true&amp;theme=default">
-  </picture>
+[![Followers](https://img.shields.io/github/followers/VladiHack?style=flat-square&label=Followers&logo=github)](https://github.com/VladiHack?tab=followers)
 
-  [View all public repositories →](https://github.com/VladiHack?tab=repositories)
-</div>
-
----
-
-<div align="center">
-
-Thanks for stopping by! Feel free to explore my projects or get in touch.
-
-</div>
+[View contributions →](https://github.com/VladiHack#js-contribution-activity) · [Browse all public repositories →](https://github.com/VladiHack?tab=repositories)
